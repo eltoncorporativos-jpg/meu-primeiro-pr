@@ -4,7 +4,7 @@ Este é um repositório de teste para praticar o fluxo de Pull Requests no GitHu
 
 ## Sobre
 
-Esse projeto serve apenas como exemplo para exercitar como criar branchs, commitar mudanças e abrir um PR.
+Esse projeto serve apenas como exemplo para exercitar como criar branches, commitar mudanças e abrir um PR.
 
 ## Como contribuir
 
